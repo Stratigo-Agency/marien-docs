@@ -82,6 +82,6 @@ To change a scene later, click the pencil icon on its row.
     The **Layers** list on the right shows everything in the scene. Click a name to select that item. Drag a name up or down to decide which item sits on top.
 
 !!! warning
-    Videos, websites and apps play live on the screen, which is heavy work for it. One scene can hold up to 2 of them, and only 1 video. Pictures and text have no limit.
+    Videos, websites and apps play live on the screen, which is heavy work for it. One scene can hold up to 3 of them, and up to 3 of those can be videos. Only 1 video can have sound. Pictures and text have no limit. See [Videos and scenes](videos-and-scenes.md).
 
 Next: [Create a Campaign](creating-a-campaign.md) to put your playlist on a screen.

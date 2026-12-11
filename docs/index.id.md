@@ -12,6 +12,20 @@ Tampilkan konten di layar dalam empat langkah.
 - [Live Control](live-control.md): tampilkan sebuah scene di layar saat itu juga, seperti remote.
 - [Tambah sub-account](adding-a-sub-account.md): beri rekan timmu login sendiri untuk layar yang kamu pilih.
 - [Cara kerja review](how-reviews-work.md): setujui dulu perubahan dari sub-account sebelum sampai ke layar.
+- [Pengaturan layar](screen-settings.md): rotasi, volume, kecerahan, dan kapan layar tidur.
+- [Video dan scene](videos-and-scenes.md): berapa video yang muat, dan file apa yang paling aman.
+- [Media dan aplikasi](media-and-apps.md): apa yang bisa di-upload, serta aplikasi cuaca dan jam.
+- [Notifikasi dan pembaruan](notifications-and-updates.md): lonceng, dan menjaga player tetap mutakhir.
+- [Keamanan akun dan batas paket](account-safety.md): login, akses tim, dan isi paketmu.
+
+## Kalau ada masalah
+
+- [Atasi masalah layar](fixing-a-screen.md): apa yang dicek dulu, dan cara minta bantuan kami.
+
+## Untuk teknisi
+
+- [Checklist pasang layar](screen-setup-checklist.md): seluruh pekerjaan berurutan, dari pemasangan sampai serah terima.
+- [Player web atau Android](web-or-android-player.md): pakai yang mana, dan apa saja kemampuannya.
 
 Lainnya: [Versi Player](player-releases.md) · [Device Owner lewat Wi-Fi](remote-device-owner-setup.md) · [Perbarui WebView](updating-webview.md)
 
