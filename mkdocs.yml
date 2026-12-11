@@ -43,6 +43,7 @@ nav:
   - Player Releases: player-releases.md
   - Device Owner over Wi-Fi: remote-device-owner-setup.md
   - Update the WebView: updating-webview.md
+  - Create an Account in Monitoring: creating-an-account.md
 
 markdown_extensions:
   - admonition            # !!! note / !!! warning boxes
@@ -87,6 +88,7 @@ plugins:
             Player Releases: Versi Player
             Device Owner over Wi-Fi: Device Owner lewat Wi-Fi
             Update the WebView: Perbarui WebView
+            Create an Account in Monitoring: Buat Akun di Monitoring
 
 extra_css:
   - stylesheets/extra.css
