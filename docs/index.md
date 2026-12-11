@@ -12,6 +12,20 @@ Get a screen playing in four steps.
 - [Live Control](live-control.md): show a scene on a screen right now, like a remote control.
 - [Add a sub-account](adding-a-sub-account.md): give a teammate their own login for the screens you choose.
 - [How reviews work](how-reviews-work.md): approve a sub-account's changes before they reach the screens.
+- [Screen settings](screen-settings.md): rotation, volume, brightness and when a screen sleeps.
+- [Videos and scenes](videos-and-scenes.md): how many videos fit, and which files work best.
+- [Media and apps](media-and-apps.md): what you can upload, and the weather and clock apps.
+- [Notifications and updates](notifications-and-updates.md): the bell, and keeping players up to date.
+- [Account safety and limits](account-safety.md): sign-in, your team's access and what your plan includes.
+
+## When something goes wrong
+
+- [Fix a screen problem](fixing-a-screen.md): what to check first, and how to ask us for help.
+
+## For technicians
+
+- [Screen setup checklist](screen-setup-checklist.md): the whole job in order, from install to handover.
+- [Web or Android player](web-or-android-player.md): which one to use, and what each can do.
 
 Also: [Player releases](player-releases.md) · [Device Owner over Wi-Fi](remote-device-owner-setup.md) · [Update the WebView](updating-webview.md)
 

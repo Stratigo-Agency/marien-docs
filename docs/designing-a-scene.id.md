@@ -82,6 +82,6 @@ Untuk mengubah scene nanti, klik ikon pensil di barisnya.
     Daftar **Layers** di sebelah kanan menampilkan semua isi scene. Klik sebuah nama untuk memilih item itu. Geser nama ke atas atau bawah untuk menentukan item mana yang berada di paling atas.
 
 !!! warning
-    Video, situs web, dan aplikasi diputar langsung di layar, dan itu pekerjaan berat bagi layar. Satu scene bisa berisi maksimal 2 item seperti itu, dan hanya boleh 1 video. Gambar dan teks tidak dibatasi.
+    Video, situs web, dan aplikasi diputar langsung di layar, dan itu pekerjaan berat bagi layar. Satu scene bisa berisi maksimal 3 item seperti itu, dan sampai 3 di antaranya boleh video. Hanya 1 video yang boleh bersuara. Gambar dan teks tidak dibatasi. Lihat [Video dan scene](videos-and-scenes.md).
 
 Berikutnya: [Buat Campaign](creating-a-campaign.md) untuk menayangkan playlist-mu di layar.

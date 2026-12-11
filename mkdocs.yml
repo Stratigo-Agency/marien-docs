@@ -44,6 +44,14 @@ nav:
   - Device Owner over Wi-Fi: remote-device-owner-setup.md
   - Update the WebView: updating-webview.md
   - Create an Account in Monitoring: creating-an-account.md
+  - Fix a Screen Problem: fixing-a-screen.md
+  - Videos and Scenes: videos-and-scenes.md
+  - Screen Setup Checklist: screen-setup-checklist.md
+  - Screen Settings: screen-settings.md
+  - Web or Android Player: web-or-android-player.md
+  - Notifications and Updates: notifications-and-updates.md
+  - Account Safety and Limits: account-safety.md
+  - Media and Apps: media-and-apps.md
 
 markdown_extensions:
   - admonition            # !!! note / !!! warning boxes
@@ -89,6 +97,14 @@ plugins:
             Device Owner over Wi-Fi: Device Owner lewat Wi-Fi
             Update the WebView: Perbarui WebView
             Create an Account in Monitoring: Buat Akun di Monitoring
+            Fix a Screen Problem: Atasi Masalah Layar
+            Videos and Scenes: Video dan Scene
+            Screen Setup Checklist: Checklist Pasang Layar
+            Screen Settings: Pengaturan Layar
+            Web or Android Player: Player Web atau Android
+            Notifications and Updates: Notifikasi dan Pembaruan
+            Account Safety and Limits: Keamanan Akun dan Batas
+            Media and Apps: Media dan Aplikasi
 
 extra_css:
   - stylesheets/extra.css
