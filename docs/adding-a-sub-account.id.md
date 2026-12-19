@@ -1,5 +1,12 @@
 # Tambah Sub-account
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/adding-a-sub-account-id.jpg">
+    <source src="/videos/adding-a-sub-account-id.mp4" type="video/mp4">
+  </video>
+  <figcaption>Video 31 detik, tanpa suara</figcaption>
+</figure>
+
 Sub-account adalah akun login untuk orang di timmu: staf, manajer cabang, atau agensi. Mereka punya username dan password sendiri, dan hanya melihat layar yang kamu pilihkan. Dengan begitu, kamu tidak perlu membagikan password milikmu sendiri.
 
 Hanya pemilik akun (owner) yang bisa menambahkan sub-account.

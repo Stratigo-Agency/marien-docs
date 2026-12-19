@@ -1,5 +1,12 @@
 # Buat Playlist
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/creating-a-playlist-id.jpg">
+    <source src="/videos/creating-a-playlist-id.mp4" type="video/mp4">
+  </video>
+  <figcaption>Video 30 detik, tanpa suara</figcaption>
+</figure>
+
 Playlist adalah daftar tayangan yang diputar layar satu per satu, berulang terus. Setiap item bisa berupa gambar, video, situs web, atau scene yang kamu rancang sendiri.
 
 ## Mulai playlist baru

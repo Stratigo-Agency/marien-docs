@@ -1,5 +1,12 @@
 # Live Control
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/live-control.jpg">
+    <source src="/videos/live-control.mp4" type="video/mp4">
+  </video>
+  <figcaption>17-second video, no sound</figcaption>
+</figure>
+
 Live Control is a remote control for your screens. Pick a screen, tap one of its scenes, and that scene shows on the screen right now. It's handy for last-minute news, a special offer, or showing a customer one particular slide.
 
 It works on any screen that is playing a playlist. See [Create a Campaign](creating-a-campaign.md) if a screen doesn't have one yet.

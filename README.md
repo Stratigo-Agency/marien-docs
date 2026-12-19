@@ -42,6 +42,30 @@ The site is in English (`docs.marien.co.id/`) and Indonesian (`docs.marien.co.id
 
 Drag the image into the `docs/` folder on GitHub (or a `docs/images/` folder), then in the page write `![What it shows](images/the-file.png)`.
 
+## Adding a video to a page
+
+Some pages start with a short silent video: the same screenshots as the page, with the next click circled and one line of text per step. They live in `docs/videos/` (`name.mp4` in English, `name-id.mp4` in Indonesian, plus a `.jpg` of each that shows before play).
+
+To make or change one:
+
+1. Put the page's screenshots under `docs/images/` as usual.
+2. In `video/src/videos.json`, add the page (or edit its steps): the screenshot, the box to circle as `[x, y, width, height]` in the screenshot's own pixels, and the caption in `en` and `id`.
+3. In `video/`, run `npm install` once, then `npm run render name-of-the-page` (`npm run render` alone redoes all of them). `npm run dev` opens a preview to check the result first. Needs Node 20+ and ffmpeg.
+4. Under the page's title, in both languages, paste:
+
+   ```html
+   <figure class="walkthrough">
+     <video controls preload="none" playsinline poster="/videos/name.jpg">
+       <source src="/videos/name.mp4" type="video/mp4">
+     </video>
+     <figcaption>22-second video, no sound</figcaption>
+   </figure>
+   ```
+
+   In the Indonesian page use `name-id` and "Video 22 detik, tanpa suara".
+
+Keep each video under about 1 MB: the whole site is served from GitHub Pages.
+
 ## If the site didn't update
 
 Look at the **Actions** tab. A red run means the build failed — usually a link to a page that doesn't exist, or a page not listed in `nav`. The run's log says which.

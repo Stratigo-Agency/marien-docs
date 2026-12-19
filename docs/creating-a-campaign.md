@@ -1,5 +1,12 @@
 # Create a Campaign
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/creating-a-campaign.jpg">
+    <source src="/videos/creating-a-campaign.mp4" type="video/mp4">
+  </video>
+  <figcaption>23-second video, no sound</figcaption>
+</figure>
+
 A campaign puts playlists on screens: all the time, or on a schedule.
 
 **1.** In Marien CMS, open **Campaigns** and click **New campaign**. Pick the screens, then click **Next**.

@@ -1,5 +1,12 @@
 # Create a Playlist
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/creating-a-playlist.jpg">
+    <source src="/videos/creating-a-playlist.mp4" type="video/mp4">
+  </video>
+  <figcaption>29-second video, no sound</figcaption>
+</figure>
+
 A playlist is what a screen plays, one item after another, in a loop. Each item can be a picture, a video, a website, or a scene you design yourself.
 
 ## Start a playlist

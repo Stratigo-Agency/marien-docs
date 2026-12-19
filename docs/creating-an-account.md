@@ -1,5 +1,12 @@
 # Create an Account in Monitoring
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/creating-an-account.jpg">
+    <source src="/videos/creating-an-account.mp4" type="video/mp4">
+  </video>
+  <figcaption>35-second video, no sound</figcaption>
+</figure>
+
 **Monitoring** is the Marien team's own app, at **monitoring.marien.co.id**. The team uses it to make accounts for new customers and to look after their screens. Customers never see it: they use the CMS.
 
 This page shows how to make a new account for a customer, so they can sign in to the CMS and connect their screens.

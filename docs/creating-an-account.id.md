@@ -1,5 +1,12 @@
 # Buat Akun di Monitoring
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/creating-an-account-id.jpg">
+    <source src="/videos/creating-an-account-id.mp4" type="video/mp4">
+  </video>
+  <figcaption>Video 34 detik, tanpa suara</figcaption>
+</figure>
+
 **Monitoring** adalah aplikasi khusus tim Marien, di **monitoring.marien.co.id**. Tim memakainya untuk membuat akun pelanggan baru dan memantau layar mereka. Pelanggan tidak pernah melihatnya: mereka memakai CMS.
 
 Halaman ini menunjukkan cara membuat akun baru untuk pelanggan, supaya mereka bisa masuk ke CMS dan menghubungkan layarnya.

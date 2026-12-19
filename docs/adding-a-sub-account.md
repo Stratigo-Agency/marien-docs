@@ -1,5 +1,12 @@
 # Add a Sub-account
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/adding-a-sub-account.jpg">
+    <source src="/videos/adding-a-sub-account.mp4" type="video/mp4">
+  </video>
+  <figcaption>31-second video, no sound</figcaption>
+</figure>
+
 A sub-account is a login for someone on your team: a staff member, a branch manager, an agency. They get their own username and password, and they only see the screens you choose. This way you don't have to share your own password.
 
 Only the owner of the account can add sub-accounts.

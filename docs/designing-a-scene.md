@@ -1,5 +1,12 @@
 # Design a Scene
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/designing-a-scene.jpg">
+    <source src="/videos/designing-a-scene.mp4" type="video/mp4">
+  </video>
+  <figcaption>49-second video, no sound</figcaption>
+</figure>
+
 A scene is one full screen that you design yourself. You can put pictures, videos, text, a website or the weather on it, side by side or on top of each other. It works a bit like Canva or a slide in a presentation.
 
 Use a scene when one picture or one video isn't enough. For example: a menu picture on the left, today's weather on the right, and a line of text at the bottom.
