@@ -32,7 +32,15 @@ const RING = "#ff4d3d";
 const TRACK = "#4d86ff";
 
 export type Lang = "en" | "id";
-type Step = { img: string; focus: number[]; en: string; id: string };
+type Step = {
+  img: string;
+  focus: number[];
+  en: string;
+  id: string;
+  // Indonesian videos use screenshots of the Indonesian CMS; the layout differs, so the focus box does too.
+  idImg?: string;
+  idFocus?: number[];
+};
 type Video = { slug: string; steps: Step[] };
 
 export const findVideo = (slug: string): Video => {
@@ -45,8 +53,15 @@ export const findVideo = (slug: string): Video => {
 export const stepFrames = (step: Step, lang: Lang) =>
   Math.min(150, Math.max(90, Math.round(FPS * (1.6 + step[lang].length / 14))));
 
+export const stepsFor = (slug: string, lang: Lang): Step[] =>
+  findVideo(slug).steps.map((s) =>
+    lang === "id" && s.idImg
+      ? { ...s, img: s.idImg, focus: s.idFocus ?? s.focus }
+      : s,
+  );
+
 export const totalFrames = (slug: string, lang: Lang) =>
-  findVideo(slug).steps.reduce((sum, s) => sum + stepFrames(s, lang), 0);
+  stepsFor(slug, lang).reduce((sum, s) => sum + stepFrames(s, lang), 0);
 
 type Cam = { s: number; left: number; top: number };
 
@@ -215,7 +230,7 @@ export const Walkthrough: React.FC<{ slug: string; lang: Lang }> = ({
   slug,
   lang,
 }) => {
-  const { steps } = findVideo(slug);
+  const steps = stepsFor(slug, lang);
   const durs = steps.map((s) => stepFrames(s, lang));
   let start = 0;
   let prev: Cam | null = null;
