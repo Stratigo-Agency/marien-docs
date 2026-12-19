@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "connecting-a-screen",
+    "steps": [
+      { "img": "pairing/01-screens-page.png", "focus": [1346, 36, 246, 64], "en": "Open Screens, then click Connect a screen", "id": "Buka Screens, lalu klik Connect a screen" },
+      { "img": "pairing/03-code-typed.png", "focus": [520, 396, 560, 96], "en": "Type the code shown on the screen", "id": "Ketik kode yang tampil di layar" },
+      { "img": "pairing/03-code-typed.png", "focus": [520, 506, 560, 196], "en": "Add a name and, if you like, a location", "id": "Isi nama layar dan lokasinya" },
+      { "img": "pairing/03-code-typed.png", "focus": [960, 738, 124, 60], "en": "Click Connect", "id": "Klik Connect" },
+      { "img": "pairing/05-connected.png", "focus": [984, 616, 100, 60], "en": "Connected. Click Done", "id": "Terhubung. Klik Done" },
+      { "img": "pairing/06-screen-page.png", "focus": [360, 150, 420, 170], "en": "Done. You land on the screen's page", "id": "Selesai. Kamu masuk ke halaman layarnya" }
+    ]
+  },
+  {
+    "slug": "creating-a-playlist",
+    "steps": [
+      { "img": "playlist/01-new-playlist.png", "focus": [580, 484, 440, 126], "en": "Name the playlist, then click Create", "id": "Beri nama playlist, lalu klik Create" },
+      { "img": "playlist/02-add-menu.png", "focus": [300, 156, 740, 190], "en": "Click Add media: Media, New Scene or Website", "id": "Klik Add media: Media, New Scene, atau Website" },
+      { "img": "playlist/03-pick-media.png", "focus": [360, 396, 880, 270], "en": "Tick the images and videos you want", "id": "Centang gambar dan video yang kamu mau" },
+      { "img": "playlist/03-pick-media.png", "focus": [1130, 668, 110, 56], "en": "Then click Add", "id": "Lalu klik Add" },
+      { "img": "playlist/04-media-added.png", "focus": [300, 190, 740, 260], "en": "They are now rows in your playlist", "id": "Sekarang jadi baris di playlist-mu" },
+      { "img": "playlist/05-add-website.png", "focus": [580, 470, 440, 150], "en": "For a website: type the address, click Add", "id": "Untuk situs web: ketik alamatnya, klik Add" },
+      { "img": "playlist/06-arranged.png", "focus": [300, 190, 740, 420], "en": "Drag rows to reorder them, then click Save", "id": "Geser baris untuk mengatur urutan, lalu klik Save" }
+    ]
+  },
+  {
+    "slug": "designing-a-scene",
+    "steps": [
+      { "img": "scene/01-add-menu.png", "focus": [300, 560, 740, 140], "en": "In a playlist, click Add media, then New Scene", "id": "Di playlist, klik Add media, lalu New Scene" },
+      { "img": "scene/02-blank-editor.png", "focus": [0, 60, 340, 420], "en": "Tools are on the left", "id": "Alat-alatnya ada di kiri" },
+      { "img": "scene/02-blank-editor.png", "focus": [350, 270, 950, 550], "en": "The canvas in the middle is your screen", "id": "Kanvas di tengah adalah layarmu" },
+      { "img": "scene/03-layouts.png", "focus": [96, 344, 110, 100], "en": "Layout: pick one, like Big and side", "id": "Layout: pilih satu, misalnya Big and side" },
+      { "img": "scene/04-media-in-box.png", "focus": [80, 190, 260, 380], "en": "Media: click a picture or video", "id": "Media: klik sebuah gambar atau video" },
+      { "img": "scene/04-media-in-box.png", "focus": [350, 274, 640, 540], "en": "It fills the next empty box", "id": "Isinya mengisi kotak kosong berikutnya" },
+      { "img": "scene/05-text.png", "focus": [80, 110, 250, 210], "en": "Text: pick Heading, Subheading or Body", "id": "Text: pilih Heading, Subheading, atau Body" },
+      { "img": "scene/06-apps.png", "focus": [80, 150, 540, 300], "en": "Apps: add the weather or a clock", "id": "Apps: tambahkan cuaca atau jam" },
+      { "img": "scene/07-website.png", "focus": [80, 96, 250, 96], "en": "Website: type an https address", "id": "Website: ketik alamat https" },
+      { "img": "scene/08-background.png", "focus": [80, 146, 260, 310], "en": "Background: fill what the scene doesn't cover", "id": "Background: isi bagian yang tidak tertutup scene" },
+      { "img": "scene/09-applied.png", "focus": [300, 510, 740, 100], "en": "Click Apply. The scene is one row in the playlist", "id": "Klik Apply. Scene jadi satu baris di playlist" },
+      { "img": "scene/09-applied.png", "focus": [930, 650, 110, 60], "en": "Click Save on the playlist", "id": "Klik Save di playlist" }
+    ]
+  },
+  {
+    "slug": "creating-a-campaign",
+    "steps": [
+      { "img": "campaign/01-screens.png", "focus": [330, 486, 1260, 152], "en": "Pick the screens for this campaign", "id": "Pilih layar untuk campaign ini" },
+      { "img": "campaign/01-screens.png", "focus": [1432, 926, 140, 72], "en": "Click Next", "id": "Klik Next" },
+      { "img": "campaign/02-content.png", "focus": [330, 60, 1240, 190], "en": "One playlist plays all day, every day", "id": "Satu playlist tayang sepanjang hari" },
+      { "img": "campaign/03-schedule.png", "focus": [350, 660, 1220, 270], "en": "Or use Schedule: a playlist per time slot", "id": "Atau pakai Schedule: playlist per jam dan hari" },
+      { "img": "campaign/04-review.png", "focus": [368, 458, 600, 52], "en": "Name the campaign", "id": "Beri nama campaign" },
+      { "img": "campaign/04-review.png", "focus": [1312, 928, 260, 68], "en": "Click Release Campaign, then confirm", "id": "Klik Release Campaign, lalu konfirmasi" }
+    ]
+  },
+  {
+    "slug": "live-control",
+    "steps": [
+      { "img": "live/01-live-control.png", "focus": [450, 290, 292, 62], "en": "In Live Control, click Take control on a screen", "id": "Di Live Control, klik Take control di sebuah layar" },
+      { "img": "live/02-remote.png", "focus": [310, 256, 300, 190], "en": "Tap a scene to show it now", "id": "Ketuk sebuah scene untuk tampil sekarang" },
+      { "img": "live/03-live.png", "focus": [304, 120, 1232, 96], "en": "The blue Live bar shows it is held", "id": "Bar biru Live berarti scene sedang ditahan" },
+      { "img": "live/03-live.png", "focus": [1384, 136, 130, 66], "en": "Click End live to go back to normal", "id": "Klik End live untuk kembali seperti biasa" }
+    ]
+  },
+  {
+    "slug": "how-reviews-work",
+    "steps": [
+      { "img": "review/01-send-for-review.png", "focus": [896, 600, 190, 64], "en": "Sub-account: click Send for review when you save", "id": "Sub-account: klik Send for review saat menyimpan" },
+      { "img": "review/02-sent.png", "focus": [330, 226, 1260, 112], "en": "Nothing changes on the screens yet", "id": "Di layar belum ada yang berubah" },
+      { "img": "review/03-waiting.png", "focus": [330, 270, 1260, 110], "en": "Follow it under Reviews, in Waiting", "id": "Pantau di Reviews, bagian Waiting" },
+      { "img": "review/04-owner-list.png", "focus": [330, 270, 1260, 110], "en": "Owner: open Reviews and click the change", "id": "Owner: buka Reviews, lalu klik perubahannya" },
+      { "img": "review/05-review-after.png", "focus": [360, 456, 210, 56], "en": "Compare with the Before and After tabs", "id": "Bandingkan lewat tab Before dan After" },
+      { "img": "review/05-review-after.png", "focus": [1400, 926, 170, 72], "en": "Happy with it? Click Approve", "id": "Sudah sesuai? Klik Approve" },
+      { "img": "review/07-approved.png", "focus": [344, 938, 140, 64], "en": "Approved. The screens follow in seconds", "id": "Disetujui. Layar mengikuti dalam beberapa detik" },
+      { "img": "review/08-reject.png", "focus": [520, 476, 560, 208], "en": "Or click Reject and say why", "id": "Atau klik Reject dan tulis alasannya" },
+      { "img": "review/09-result.png", "focus": [330, 270, 1260, 206], "en": "Every decision is kept in Reviews", "id": "Setiap keputusan tercatat di Reviews" }
+    ]
+  },
+  {
+    "slug": "adding-a-sub-account",
+    "steps": [
+      { "img": "accounts/01-settings.png", "focus": [16, 930, 290, 76], "en": "Click the gear next to your name to open Settings", "id": "Klik ikon roda gigi di samping namamu untuk buka Settings" },
+      { "img": "accounts/02-user-management.png", "focus": [500, 160, 150, 50], "en": "Open the Sub Accounts tab", "id": "Buka tab Sub Accounts" },
+      { "img": "accounts/02-user-management.png", "focus": [1368, 242, 226, 60], "en": "Click Add sub account", "id": "Klik Add sub account" },
+      { "img": "accounts/03-add-user.png", "focus": [516, 190, 572, 330], "en": "Fill in username, name and password", "id": "Isi username, nama, dan password" },
+      { "img": "accounts/03-add-user.png", "focus": [516, 590, 572, 240], "en": "Tick the screens they can manage", "id": "Centang layar yang boleh dia kelola" },
+      { "img": "accounts/03-add-user.png", "focus": [970, 862, 116, 64], "en": "Click Create", "id": "Klik Create" },
+      { "img": "accounts/04-user-added.png", "focus": [330, 540, 1260, 100], "en": "The new person is in the list", "id": "Orang barunya muncul di daftar" },
+      { "img": "accounts/05-actions.png", "focus": [1330, 600, 250, 256], "en": "Change screens, reset password or deactivate here", "id": "Ubah layar, reset password, atau nonaktifkan di sini" }
+    ]
+  },
+  {
+    "slug": "creating-an-account",
+    "steps": [
+      { "img": "monitoring/01-accounts.png", "focus": [1400, 24, 160, 56], "en": "In Accounts, click the blue button at the top right", "id": "Di Akun, klik tombol biru di kanan atas" },
+      { "img": "monitoring/02-account-types.png", "focus": [340, 176, 920, 670], "en": "See what each type of account can do", "id": "Lihat apa yang bisa dilakukan tiap jenis akun" },
+      { "img": "monitoring/03-new-account.png", "focus": [586, 80, 430, 90], "en": "Pick Client for a customer", "id": "Pilih Klien untuk pelanggan" },
+      { "img": "monitoring/03-new-account.png", "focus": [586, 180, 430, 400], "en": "Fill in the organisation and the main user", "id": "Isi organisasi dan pengguna utama" },
+      { "img": "monitoring/03-new-account.png", "focus": [586, 770, 430, 200], "en": "Set the limits and the end date, if any", "id": "Atur batas dan tanggal berakhir, kalau perlu" },
+      { "img": "monitoring/03-new-account.png", "focus": [926, 954, 90, 50], "en": "Click the blue button at the bottom", "id": "Klik tombol biru di bawah" },
+      { "img": "monitoring/04-account-ready.png", "focus": [570, 360, 460, 310], "en": "Ready. Pass the sign-in details on", "id": "Siap. Teruskan detail masuknya ke pelanggan" },
+      { "img": "monitoring/05-account-actions.png", "focus": [280, 216, 1280, 84], "en": "Until they sign in, it says Temporary password", "id": "Sampai mereka masuk, akunnya berlabel Kata sandi sementara" }
+    ]
+  }
+]

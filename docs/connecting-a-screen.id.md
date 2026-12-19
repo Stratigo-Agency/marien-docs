@@ -1,5 +1,12 @@
 # Hubungkan Layar
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/connecting-a-screen-id.jpg">
+    <source src="/videos/connecting-a-screen-id.mp4" type="video/mp4">
+  </video>
+  <figcaption>Video 22 detik, tanpa suara</figcaption>
+</figure>
+
 Layar harus sedang menampilkan kode pairing. Lihat [Siapkan Perangkat](setting-up-your-device.md).
 
 **1.** Di Marien CMS, buka **Screens** lalu klik **Connect a screen**.

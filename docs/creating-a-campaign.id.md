@@ -1,5 +1,12 @@
 # Buat Campaign
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/creating-a-campaign-id.jpg">
+    <source src="/videos/creating-a-campaign-id.mp4" type="video/mp4">
+  </video>
+  <figcaption>Video 23 detik, tanpa suara</figcaption>
+</figure>
+
 Campaign menayangkan playlist di layar: terus-menerus, atau sesuai jadwal.
 
 **1.** Di Marien CMS, buka **Campaigns** lalu klik **New campaign**. Pilih layarnya, lalu klik **Next**.

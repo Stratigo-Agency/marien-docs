@@ -1,5 +1,12 @@
 # Rancang Scene
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/designing-a-scene-id.jpg">
+    <source src="/videos/designing-a-scene-id.mp4" type="video/mp4">
+  </video>
+  <figcaption>Video 50 detik, tanpa suara</figcaption>
+</figure>
+
 Scene adalah satu tampilan layar penuh yang kamu rancang sendiri. Di dalamnya kamu bisa menaruh gambar, video, teks, situs web, atau info cuaca, berdampingan maupun bertumpuk. Cara kerjanya mirip Canva atau satu slide di presentasi.
 
 Pakai scene kalau satu gambar atau satu video saja belum cukup. Contohnya: gambar menu di kiri, cuaca hari ini di kanan, dan sebaris teks di bagian bawah.

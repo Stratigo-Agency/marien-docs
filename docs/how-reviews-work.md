@@ -1,5 +1,12 @@
 # How Reviews Work
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/how-reviews-work.jpg">
+    <source src="/videos/how-reviews-work.mp4" type="video/mp4">
+  </video>
+  <figcaption>37-second video, no sound</figcaption>
+</figure>
+
 Reviews let the owner of an account check changes before they reach the screens. When a [sub-account](adding-a-sub-account.md) saves something that would change what a screen shows, the change waits in **Reviews**. The owner looks at it, then approves or rejects it. Until then, the screens keep showing what they showed before.
 
 Owners don't need reviews. Their changes go straight to the screens.

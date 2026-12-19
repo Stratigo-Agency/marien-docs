@@ -1,5 +1,12 @@
 # Live Control
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/live-control-id.jpg">
+    <source src="/videos/live-control-id.mp4" type="video/mp4">
+  </video>
+  <figcaption>Video 19 detik, tanpa suara</figcaption>
+</figure>
+
 Live Control adalah remote untuk layar-layarmu. Pilih sebuah layar, ketuk salah satu scene-nya, dan scene itu langsung tampil di layar saat itu juga. Cocok digunakan kamu ingin menunjukkan satu slide tertentu kepada pelanggan.
 
 Fitur ini bisa dipakai di layar mana pun yang sedang memutar playlist. Kalau sebuah layar belum punya playlist, lihat [Buat Campaign](creating-a-campaign.md).

@@ -1,5 +1,12 @@
 # Connect a Screen
 
+<figure class="walkthrough">
+  <video controls preload="none" playsinline poster="/videos/connecting-a-screen.jpg">
+    <source src="/videos/connecting-a-screen.mp4" type="video/mp4">
+  </video>
+  <figcaption>23-second video, no sound</figcaption>
+</figure>
+
 The screen must be showing a pairing code. See [Set Up Your Device](setting-up-your-device.md).
 
 **1.** In Marien CMS, open **Screens** and click **Connect a screen**.
