@@ -49,8 +49,8 @@ Some pages start with a short silent video: the same screenshots as the page, wi
 To make or change one:
 
 1. Put the page's screenshots under `docs/images/` as usual.
-2. In `video/src/videos.json`, add the page (or edit its steps): the screenshot, the box to circle as `[x, y, width, height]` in the screenshot's own pixels, and the caption in `en` and `id`.
-3. In `video/`, run `npm install` once, then `npm run render name-of-the-page` (`npm run render` alone redoes all of them). `npm run dev` opens a preview to check the result first. Needs Node 20+ and ffmpeg.
+2. In `video/src/videos.json`, add the page (or edit its steps): the screenshot, the box to circle as `[x, y, width, height]` in the screenshot's own pixels, and the caption in `en` and `id`. The Indonesian video shows the Indonesian CMS, so each step also has `idImg` (a screenshot under `docs/images/ui-id/`, taken with the CMS language set to Indonesian) and `idFocus` (its own box, because the layout shifts), and the `id` caption uses the button names as they appear in that screenshot.
+3. In `video/`, run `npm install` once, then `npm run render name-of-the-page` (`npm run render` alone redoes all of them; add `-- --lang=id` to redo only the Indonesian ones). `npm run dev` opens a preview to check the result first. Needs Node 20+ and ffmpeg.
 4. Under the page's title, in both languages, paste:
 
    ```html

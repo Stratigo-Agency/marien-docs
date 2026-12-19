@@ -4,7 +4,7 @@
   <video controls preload="none" playsinline poster="/videos/how-reviews-work-id.jpg">
     <source src="/videos/how-reviews-work-id.mp4" type="video/mp4">
   </video>
-  <figcaption>Video 38 detik, tanpa suara</figcaption>
+  <figcaption>Video 40 detik, tanpa suara</figcaption>
 </figure>
 
 Review membuat owner (pemilik akun) bisa memeriksa perubahan sebelum perubahan itu sampai ke layar. Saat [sub-account](adding-a-sub-account.md) menyimpan sesuatu yang akan mengubah tampilan di layar, perubahan itu menunggu di **Reviews**. Owner melihatnya, lalu menyetujui atau menolaknya. Selama belum diputuskan, layar tetap menampilkan apa yang tadi tampil.
