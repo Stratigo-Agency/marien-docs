@@ -13,6 +13,7 @@ Tampilkan konten di layar dalam empat langkah.
 - [Tambah sub-account](adding-a-sub-account.md): beri rekan timmu login sendiri untuk layar yang kamu pilih.
 - [Cara kerja review](how-reviews-work.md): setujui dulu perubahan dari sub-account sebelum sampai ke layar.
 - [Pengaturan layar](screen-settings.md): rotasi, volume, kecerahan, dan kapan layar tidur.
+- [Keluar dari Player](leaving-the-player.md): keluar dari Marien Player di layar yang terkunci untuk membuka Settings atau aplikasi lain.
 - [Video dan scene](videos-and-scenes.md): berapa video yang muat, dan file apa yang paling aman.
 - [Media dan aplikasi](media-and-apps.md): apa yang bisa di-upload, serta aplikasi cuaca dan jam.
 - [Notifikasi dan pembaruan](notifications-and-updates.md): lonceng, dan menjaga player tetap mutakhir.

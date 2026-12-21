@@ -13,6 +13,7 @@ Get a screen playing in four steps.
 - [Add a sub-account](adding-a-sub-account.md): give a teammate their own login for the screens you choose.
 - [How reviews work](how-reviews-work.md): approve a sub-account's changes before they reach the screens.
 - [Screen settings](screen-settings.md): rotation, volume, brightness and when a screen sleeps.
+- [Leave the Player](leaving-the-player.md): get out of Marien Player on a locked screen to open Settings or another app.
 - [Videos and scenes](videos-and-scenes.md): how many videos fit, and which files work best.
 - [Media and apps](media-and-apps.md): what you can upload, and the weather and clock apps.
 - [Notifications and updates](notifications-and-updates.md): the bell, and keeping players up to date.

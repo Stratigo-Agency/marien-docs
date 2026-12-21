@@ -49,7 +49,7 @@ Aktifkan **Touchscreen** lock kalau layar ada di tempat umum dan tidak boleh dis
 
 Dua pengaturan ini untuk layar Android.
 
-- **App lock PIN** adalah kode angka. Siapa pun yang mau keluar dari player harus mengetiknya. Tanpa PIN, siapa saja yang bisa menyentuh layar bisa keluar.
+- **App lock PIN** adalah kode angka. Siapa pun yang mau keluar dari player harus mengetiknya. Tanpa PIN, siapa saja yang bisa menyentuh layar bisa keluar. Belum tahu caranya? Lihat [Keluar dari Player](leaving-the-player.md).
 - **Back to app** mengembalikan player setelah 30 detik tanpa sentuhan. Teknisi yang sedang bekerja di aplikasi lain tidak ditarik kembali selama masih mengetuk.
 
 Untuk kunci paling kuat, jadikan layarnya [Device Owner](remote-device-owner-setup.md). Tanpa itu, tombol Home dan gestur dari tepi layar masih bisa keluar dari player.
