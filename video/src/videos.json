@@ -98,5 +98,15 @@
       { "img": "monitoring/04-account-ready.png", "focus": [570,  360,  460,  310], "en": "Ready. Pass the sign-in details on", "id": "Siap. Teruskan detail masuknya ke pelanggan", "idImg": "ui-id/monitoring/04-account-ready.png", "idFocus": [506,  360,  588,  308] },
       { "img": "monitoring/05-account-actions.png", "focus": [280,  216,  1280,  84], "en": "Until they sign in, it says Temporary password", "id": "Sampai mereka masuk, akunnya berlabel Kata sandi sementara", "idImg": "ui-id/monitoring/05-account-actions.png", "idFocus": [326,  228,  250,  56] }
     ]
+  },
+  {
+    "slug": "leaving-the-player",
+    "steps": [
+      { "img": "leave-player/01-playing.png", "focus": [522,  20,  115,  200], "en": "Tap the top-left corner 5 times, fast", "id": "Ketuk pojok kiri atas 5 kali, cepat" },
+      { "img": "leave-player/02-menu.png", "focus": [610,  566,  150,  50], "en": "A menu opens. Tap Leave player", "id": "Menu muncul. Ketuk Leave player" },
+      { "img": "leave-player/03-pin.png", "focus": [584,  342,  430,  340], "en": "If asked, type the PIN", "id": "Kalau diminta, ketik PIN" },
+      { "img": "leave-player/03-pin.png", "focus": [900,  620,  120,  50], "en": "Then tap Leave", "id": "Lalu ketuk Leave" },
+      { "img": "leave-player/04-apps.png", "focus": [700,  470,  200,  150], "en": "To come back, open Marien Player", "id": "Untuk kembali, buka Marien Player" }
+    ]
   }
 ]

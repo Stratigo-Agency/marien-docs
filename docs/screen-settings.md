@@ -49,7 +49,7 @@ Turn on **Touchscreen** lock when the screen is in a public place and nobody sho
 
 These two settings are for Android screens.
 
-- **App lock PIN** is a number code. Anyone who wants to leave the player must type it. Without a PIN, anyone with access to the screen can leave.
+- **App lock PIN** is a number code. Anyone who wants to leave the player must type it. Without a PIN, anyone with access to the screen can leave. Not sure how to leave? See [Leave the Player](leaving-the-player.md).
 - **Back to app** brings the player back after 30 seconds without a touch. A technician working in another app is not pulled back while still tapping.
 
 For the strongest lock, make the screen a [Device Owner](remote-device-owner-setup.md). Without it, the Home button and screen edge gestures can leave the player.
