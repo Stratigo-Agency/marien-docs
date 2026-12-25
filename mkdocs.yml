@@ -11,52 +11,77 @@ repo_url: https://github.com/Stratigo-Agency/marien-docs
 repo_name: marien-docs
 edit_uri: edit/main/docs/
 
+# The look is our own, in theme/: the same as the documentation inside Marien Monitoring.
 theme:
-  name: material
-  logo: images/marien-wordmark-white.png
-  favicon: images/favicon.png
-  language: en
-  palette:
-    scheme: default
-    primary: custom       # the Marien blues, set in stylesheets/extra.css
-    accent: custom
-  features:
-    - content.action.edit    # the "edit this page" pencil
-    - content.code.copy      # copy button on every command
-    - navigation.sections
-    - navigation.top
-    - navigation.footer
-    - search.highlight
-    - search.suggest
-    - toc.follow
+  name: null
+  custom_dir: theme
+  static_templates:
+    - 404.html
 
+hooks:
+  - theme/hooks.py
+
+# The menu on the left. A group is a title with its guides under it; the arrows at the end of a guide follow
+# the same order.
 nav:
-  - Home: index.md
-  - Set Up Your Device: setting-up-your-device.md
-  - Connect a Screen: connecting-a-screen.md
-  - Create a Playlist: creating-a-playlist.md
-  - Design a Scene: designing-a-scene.md
-  - Create a Campaign: creating-a-campaign.md
-  - Live Control: live-control.md
-  - Add a Sub-account: adding-a-sub-account.md
-  - How Reviews Work: how-reviews-work.md
-  - Player Releases: player-releases.md
-  - Device Owner over Wi-Fi: remote-device-owner-setup.md
-  - Update the WebView: updating-webview.md
-  - Create an Account in Monitoring: creating-an-account.md
-  - Fix a Screen Problem: fixing-a-screen.md
-  - Videos and Scenes: videos-and-scenes.md
-  - Screen Setup Checklist: screen-setup-checklist.md
-  - Screen Settings: screen-settings.md
-  - Leave the Player: leaving-the-player.md
-  - Web or Android Player: web-or-android-player.md
-  - Notifications and Updates: notifications-and-updates.md
-  - Account Safety and Limits: account-safety.md
-  - Media and Apps: media-and-apps.md
+  - Get started:
+      - Introduction: index.md
+      - Set Up Your Device: setting-up-your-device.md
+      - Connect a Screen: connecting-a-screen.md
+      - Create a Playlist: creating-a-playlist.md
+      - Design a Scene: designing-a-scene.md
+      - Create a Campaign: creating-a-campaign.md
+  - Day to day:
+      - Live Control: live-control.md
+      - Add a Sub-account: adding-a-sub-account.md
+      - How Reviews Work: how-reviews-work.md
+      - Screen Settings: screen-settings.md
+      - Leave the Player: leaving-the-player.md
+      - Videos and Scenes: videos-and-scenes.md
+      - Media and Apps: media-and-apps.md
+      - Notifications and Updates: notifications-and-updates.md
+      - Account Safety and Limits: account-safety.md
+  - When something goes wrong:
+      - Fix a Screen Problem: fixing-a-screen.md
+  - For technicians:
+      - Screen Setup Checklist: screen-setup-checklist.md
+      - Web or Android Player: web-or-android-player.md
+      - Player Releases: player-releases.md
+      - Device Owner over Wi-Fi: remote-device-owner-setup.md
+      - Update the WebView: updating-webview.md
+  - For the Marien team:
+      - Create an Account in Monitoring: creating-an-account.md
+
+# The icon of each guide, on its card and in the search. The names are in theme/icons.html. A guide that is
+# not listed here gets a plain page.
+extra:
+  icons:
+    index: book-open
+    setting-up-your-device: package-open
+    connecting-a-screen: link
+    creating-a-playlist: list-video
+    designing-a-scene: layout-template
+    creating-a-campaign: calendar-range
+    live-control: gamepad-2
+    adding-a-sub-account: user-round-plus
+    how-reviews-work: clipboard-check
+    screen-settings: sliders-horizontal
+    leaving-the-player: log-out
+    videos-and-scenes: film
+    media-and-apps: images
+    notifications-and-updates: bell
+    account-safety: shield-check
+    fixing-a-screen: wrench
+    screen-setup-checklist: list-checks
+    web-or-android-player: monitor-smartphone
+    player-releases: download
+    remote-device-owner-setup: wifi
+    updating-webview: refresh-cw
+    creating-an-account: building-2
 
 markdown_extensions:
   - admonition            # !!! note / !!! warning boxes
-  - attr_list             # { .md-button } on a link
+  - attr_list             # { width="300" } on a picture
   - md_in_html
   - tables
   - toc:
@@ -66,16 +91,15 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.tabbed:       # === "Windows" / === "Mac" tabs
       alternate_style: true
+  - pymdownx.tasklist:     # - [ ] a line to tick off
+      clickable_checkbox: true
 
 plugins:
-  - search
   # English is the default (docs.marien.co.id/); Indonesian lives under /id/. Pages are
   # paired by file name: page.md is English, page.id.md is its Indonesian twin. Images are
-  # shared. The language switcher in the header is added by the plugin.
+  # shared.
   - i18n:
       docs_structure: suffix
-      reconfigure_material: true
-      reconfigure_search: true
       languages:
         - locale: en
           default: true
@@ -85,7 +109,12 @@ plugins:
           name: Bahasa Indonesia
           build: true
           nav_translations:
-            Home: Beranda
+            Get started: Mulai di sini
+            Day to day: Sehari-hari
+            When something goes wrong: Kalau ada masalah
+            For technicians: Untuk teknisi
+            For the Marien team: Untuk tim Marien
+            Introduction: Pengantar
             Set Up Your Device: Siapkan Perangkat
             Connect a Screen: Hubungkan Layar
             Create a Playlist: Buat Playlist
@@ -107,6 +136,3 @@ plugins:
             Notifications and Updates: Notifikasi dan Pembaruan
             Account Safety and Limits: Keamanan Akun dan Batas
             Media and Apps: Media dan Aplikasi
-
-extra_css:
-  - stylesheets/extra.css

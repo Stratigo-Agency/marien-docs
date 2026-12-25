@@ -24,19 +24,21 @@ Pages are Markdown. The few things worth knowing:
       The text, indented by four spaces.
   ```
 
-  Use `note`, `tip`, `info` or `warning`.
+  Use `note`, `tip` or `warning`. Any other word looks like a note.
+
+- A list to tick off: start each line with `- [ ]`.
 
 - A link to another guide: `[Connecting a Screen](connecting-a-screen.md)`.
 
 ## Two languages
 
-The site is in English (`docs.marien.co.id/`) and Indonesian (`docs.marien.co.id/id/`); readers switch with the language icon in the header. Every page is a pair of files: `creating-a-campaign.md` is English, `creating-a-campaign.id.md` is its Indonesian twin. When you change one, change the other. Indonesian copy uses "kamu", never "Anda", and keeps button names exactly as they appear in Marien CMS (which is in English), e.g. klik **Connect a screen**.
+The site is in English (`docs.marien.co.id/`) and Indonesian (`docs.marien.co.id/id/`); readers switch with the language button in the header. Every page is a pair of files: `creating-a-campaign.md` is English, `creating-a-campaign.id.md` is its Indonesian twin. When you change one, change the other. Indonesian copy uses "kamu", never "Anda", and keeps button names exactly as they appear in Marien CMS (which is in English), e.g. klik **Connect a screen**.
 
 ## Adding a page
 
 1. Add a new `.md` file in `docs/` (all lowercase, hyphens for spaces, e.g. `power-schedules.md`) and its Indonesian twin `power-schedules.id.md`.
-2. Add it to the `nav` list in `mkdocs.yml` so it appears in the sidebar, and its Indonesian title under `nav_translations`.
-3. Add a row for it on `docs/index.md` and `docs/index.id.md`.
+2. In `mkdocs.yml`, add it to a group in the `nav` list so it appears in the menu, its Indonesian title under `nav_translations`, and an icon under `extra.icons` (the names are in `theme/icons.html`).
+3. Add a line for it on `docs/index.md` and `docs/index.id.md`, like the ones there: `- [Power schedules](power-schedules.md): when a screen sleeps`. It becomes a card.
 
 ## Adding an image
 
@@ -65,6 +67,30 @@ To make or change one:
    In the Indonesian page use `name-id` and "Video 22 detik, tanpa suara".
 
 Keep each video under about 1 MB: the whole site is served from GitHub Pages.
+
+## Changing how the site looks
+
+The look is our own and lives in `theme/`. It follows the documentation inside Marien Monitoring, so the two should stay alike. Pages, pictures and videos are not in there, so a change to the look never touches a guide.
+
+- `base.html` is the frame around every page (header, menu, search), `main.html` is a guide, `404.html` is the page for a wrong address.
+- `strings.html` has the site's own words (buttons, search) in both languages.
+- `assets/docs.css` has the colours, sizes and spacing, `assets/docs.js` what happens on a click.
+- `hooks.py` turns the lists on the home page into cards, adds the icons to boxes and writes the search.
+
+To see the site on your own computer you need Python (the site itself is built with 3.12). In this folder, once:
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+```
+
+Then start it and open http://127.0.0.1:8000. It follows every change you save, except in `hooks.py`: stop it with Ctrl+C and start it again for that.
+
+```bash
+.venv/bin/mkdocs serve -w theme
+```
+
+On Windows, use `.venv\Scripts\` in place of `.venv/bin/`.
 
 ## If the site didn't update
 

@@ -1,0 +1,13 @@
+{# GitHub Pages shows this for any address that doesn't exist, in whichever language it was: one file for
+   both, so docs.js switches the words when the address starts with /id/. #}
+{% extends 'base.html' %}
+
+{% block article %}
+{% for code, s in strings.STRINGS.items() %}
+<div class="text" data-lost="{{ code }}" lang="{{ code }}"{% if code != 'en' %} hidden{% endif %}>
+  <h1>{{ s.lost_title }}</h1>
+  <p>{{ s.lost_text }}</p>
+  <p><a class="button" href="{{ ('id/' if code == 'id' else '.')|url }}">{{ s.lost_home }}</a></p>
+</div>
+{% endfor %}
+{% endblock %}
