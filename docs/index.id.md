@@ -5,13 +5,13 @@ Tampilkan konten di layar dalam empat langkah.
 1. [Siapkan perangkat](setting-up-your-device.md): pasang Marien Player di layar.
 2. [Hubungkan layar](connecting-a-screen.md): masukkan kode dari layar ke Marien CMS.
 3. [Buat playlist](creating-a-playlist.md): isi tayangan yang akan diputar layar. Mau menggabungkan gambar, video, teks, dan lainnya dalam satu tampilan? [Rancang scene](designing-a-scene.md).
-4. [Buat campaign](creating-a-campaign.md): tayangkan playlist itu di layar.
+4. [Buat kampanye](creating-a-campaign.md): tayangkan playlist itu di layar.
 
 ## Mengelola layar sehari-hari
 
-- [Live Control](live-control.md): tampilkan sebuah scene di layar saat itu juga, seperti remote.
-- [Tambah sub-account](adding-a-sub-account.md): beri rekan timmu login sendiri untuk layar yang kamu pilih.
-- [Cara kerja review](how-reviews-work.md): setujui dulu perubahan dari sub-account sebelum sampai ke layar.
+- [Kontrol Langsung](live-control.md): tampilkan sebuah scene di layar saat itu juga, seperti remote.
+- [Tambah sub akun](adding-a-sub-account.md): beri rekan timmu login sendiri untuk layar yang kamu pilih.
+- [Cara kerja persetujuan](how-reviews-work.md): setujui dulu perubahan dari sub akun sebelum sampai ke layar.
 - [Pengaturan layar](screen-settings.md): rotasi, volume, kecerahan, dan kapan layar tidur.
 - [Keluar dari Player](leaving-the-player.md): keluar dari Marien Player di layar yang terkunci untuk membuka Settings atau aplikasi lain.
 - [Video dan scene](videos-and-scenes.md): berapa video yang muat, dan file apa yang paling aman.

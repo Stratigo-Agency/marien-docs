@@ -13,13 +13,13 @@ Use a scene when one picture or one video isn't enough. For example: a menu pict
 
 ## Open the scene editor
 
-**1.** Open a playlist (see [Create a Playlist](creating-a-playlist.md)). Click **Add media**, then **New Scene**.
+**1.** Open a playlist (see [Create a Playlist](creating-a-playlist.md)). Click **Add media**, then **New scene**.
 
-![Add media, then New Scene](images/scene/01-add-menu.png)
+![Add media, then New scene](images/scene/01-add-menu.png)
 
 **2.** The editor opens on top of the page. Take a moment to look around:
 
-- **Left:** the tools: **Layout**, **Media**, **Apps**, **Website**, **Text** and **Background**.
+- **Left:** the tools: **Layout**, **Media**, **Apps**, **Website**, **Text**, **Audio** and **Background**.
 - **Middle:** the canvas, which is your screen.
 - **Right:** the **Layers** list and the settings of whatever you've clicked.
 - **Top:** **Shown on** is the screen shape you're designing for. Pick your own screen here so what you see is what the screen will show. **Apply** saves the scene.
@@ -51,7 +51,7 @@ Click an item on the canvas to change it:
 
 You can change the **Size**, make the text **B**old, align it left, centre or right, change its **Colour**, and tick **Box** to put a coloured block behind it. Drag the text box to where you want it.
 
-![A line of text with a dark box behind it](images/scene/05-text.png)
+![A line of text in the scene](images/scene/05-text.png)
 
 ## Add the weather or a clock
 

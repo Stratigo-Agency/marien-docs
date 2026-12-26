@@ -1,4 +1,4 @@
-# Buat Campaign
+# Buat Kampanye
 
 <figure class="walkthrough">
   <video controls preload="none" playsinline poster="/videos/creating-a-campaign-id.jpg">
@@ -7,33 +7,33 @@
   <figcaption>Video 23 detik, tanpa suara</figcaption>
 </figure>
 
-Campaign menayangkan playlist di layar: terus-menerus, atau sesuai jadwal.
+Kampanye menayangkan playlist di layar: terus-menerus, atau sesuai jadwal.
 
-**1.** Di Marien CMS, buka **Campaigns** lalu klik **New campaign**. Pilih layarnya, lalu klik **Next**.
+**1.** Di Marien CMS, buka **Kampanye** lalu klik **Kampanye baru**. Pilih layarnya, lalu klik **Lanjut**.
 
-![Memilih layar](images/campaign/01-screens.png)
+![Memilih layar](images/ui-id/campaign/01-screens.png)
 
 !!! note
-    Satu layar hanya bisa ada di satu campaign pada satu waktu. Layar yang berwarna abu-abu sudah ada di campaign lain: ubah campaign itu saja.
+    Satu layar hanya bisa ada di satu kampanye pada satu waktu. Layar yang berwarna abu-abu sudah ada di kampanye lain: ubah kampanye itu saja.
 
 **2.** Pilih apa yang diputar:
 
-- **One playlist**: pilih satu playlist untuk diputar seharian, setiap hari.
-- **Schedule**: tambahkan satu playlist untuk tiap rentang waktu (jam dan hari). Kamu juga bisa menentukan tanggal mulai dan tanggal selesai.
+- **Satu playlist**: pilih satu playlist untuk diputar seharian, setiap hari.
+- **Jadwal**: tentukan jam dan hari untuk tiap playlist. Klik **Tambah playlist** untuk menambah yang lain. Kalau sebuah playlist hanya tayang di tanggal tertentu, klik **Atur tanggal** di bawah playlist itu: tiap playlist punya tanggalnya sendiri.
 
-Klik **Next**.
+Klik **Lanjut**.
 
-![Satu playlist diputar terus-menerus](images/campaign/02-content.png)
+![Satu playlist diputar terus-menerus](images/ui-id/campaign/02-content.png)
 
-![Jadwal: satu playlist untuk tiap rentang waktu](images/campaign/03-schedule.png)
+![Jadwal: satu playlist untuk tiap rentang waktu](images/ui-id/campaign/03-schedule.png)
 
-**3.** Beri nama campaign, periksa pengaturannya, lalu klik **Release Campaign**, dan klik **Release Campaign** sekali lagi untuk konfirmasi.
+**3.** Beri nama kampanye, periksa pengaturannya, lalu klik **Tayangkan Kampanye**, dan klik **Tayangkan Kampanye** sekali lagi untuk konfirmasi.
 
-![Langkah pemeriksaan](images/campaign/04-review.png)
+![Langkah pemeriksaan](images/ui-id/campaign/04-review.png)
 
 **4.** Selesai. Layar mulai memutar tayangan dalam beberapa detik.
 
-Untuk mengubahnya nanti, buka campaign dari **Campaigns**, ubah isinya, lalu klik **Save & Apply**.
+Untuk mengubahnya nanti, buka kampanye dari **Kampanye**, ubah isinya, lalu klik **Simpan & terapkan**.
 
-!!! note "Pakai sub-account?"
-    Kotak konfirmasinya bertuliskan **Send for review**. Layar tidak berubah sampai owner menyetujuinya. Lihat [Cara Kerja Review](how-reviews-work.md).
+!!! note "Pakai sub akun?"
+    Kotak konfirmasinya bertuliskan **Kirim untuk disetujui**. Layar tidak berubah sampai pemilik menyetujuinya, kecuali pemilik mematikan persetujuan untukmu. Lihat [Cara Kerja Persetujuan](how-reviews-work.md).

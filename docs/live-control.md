@@ -13,11 +13,11 @@ It works on any screen that is playing a playlist. See [Create a Campaign](creat
 
 ## Take control of a screen
 
-**1.** In Marien CMS, open **Live Control**. You'll see a card for each of your screens, with its name, whether it's **Online** or **Offline**, and the playlist it is playing now.
+**1.** In Marien CMS, open **Live Control**. You'll see a list of your screens, each with its name, whether it's **Online** or **Offline**, and the playlist it is playing now.
 
-![The Live Control page with a card for every screen](images/live/01-live-control.png)
+![The Live Control page with a row for every screen](images/live/01-live-control.png)
 
-**2.** Click **Take control** on the screen you want. If the card says **Assign a playlist** instead, the screen has nothing to control yet.
+**2.** Click **Take control** on the screen you want. If the button says **Assign a playlist** instead, the screen has nothing to control yet.
 
 **3.** The remote opens. The pictures are the scenes of the playlist, numbered in the order they play. At the top, the bar says which playlist the screen is playing.
 
@@ -43,7 +43,7 @@ It works on any screen that is playing a playlist. See [Create a Campaign](creat
     Need a quick message, like "Closing early today"? Make a scene for it (see [Design a Scene](designing-a-scene.md)), add it to the screen's playlist, then show it with Live Control.
 
 !!! note
-    Scenes you've switched off in the playlist (with the switch on the right of their row) are skipped on the screen, so they don't appear in the remote either.
+    Scenes you've switched off in the playlist (with the eye on their row) are skipped on the screen, so they don't appear in the remote either.
 
 !!! warning
     If a screen is **Offline**, the change reaches it when it connects to the internet again.

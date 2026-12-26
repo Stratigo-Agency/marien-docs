@@ -17,9 +17,9 @@ Only the owner of the account can add sub-accounts.
 
 ![The Settings page](images/accounts/01-settings.png)
 
-**2.** Open the **Sub Accounts** tab. You'll see everyone who can sign in to your account, with their role and the screens they can reach. Click **Add sub account**.
+**2.** Open the **Sub accounts** tab. You'll see everyone who can sign in to your account, with their role and the screens they can reach. Click **Add sub account**.
 
-![The Sub Accounts tab](images/accounts/02-user-management.png)
+![The Sub accounts tab](images/accounts/02-user-management.png)
 
 **3.** Fill in the form:
 
@@ -27,6 +27,7 @@ Only the owner of the account can add sub-accounts.
 - **Name:** how their name shows in Marien.
 - **Password:** at least 8 characters. They can change it later.
 - **Screens they can manage:** tick the screens they may work with.
+- **Their changes need my approval before they go on screens:** on by default, so you check their changes first. Turn it off if this person may publish straight to their screens.
 
 Click **Create**.
 
@@ -36,7 +37,7 @@ Click **Create**.
 
 ![The new sub-account in the list](images/accounts/04-user-added.png)
 
-**5.** Send them their username and password, and the address to sign in: **app.marien.co.id**. They can change their password under **Settings**, **Profile**, then **Reset password**.
+**5.** Send them their username and password, and the address to sign in: **app.marien.co.id**. They can change their password under **Settings**, **Profile**, then **Change password**.
 
 !!! warning
     Pass the password on in a safe way, not in a public group chat. Ask them to change it the first time they sign in.
@@ -48,9 +49,10 @@ Click the three dots at the end of their row.
 ![The menu for a sub-account](images/accounts/05-actions.png)
 
 - **Change screens:** choose which screens they can work with.
+- **Approval:** choose whether their changes wait for you or go straight to their screens. Changes already waiting stay in **Reviews**.
 - **Reset password:** set a new password for them (for example when they forget it). They're signed out everywhere and must sign in again with the new one.
 - **Deactivate:** they can't sign in until you click **Reactivate**. Nothing they made is deleted.
 - **Delete sub account:** they lose access straight away. The media and playlists they created stay in your account.
 
 !!! note
-    A sub-account only sees the screens you gave them, and they can't see **Sub Accounts**. When they change something that would be shown on a screen, you approve it first (see [How Reviews Work](how-reviews-work.md)). Everything else they do is saved right away.
+    A sub-account only sees the screens you gave them, and they can't see **Sub accounts**. When they change something that would be shown on a screen, you approve it first (see [How Reviews Work](how-reviews-work.md)), unless you turned approval off for them. Everything else they do is saved right away.

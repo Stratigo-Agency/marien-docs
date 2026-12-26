@@ -9,10 +9,10 @@ Cari **lonceng** di Marien CMS. Titik di lonceng berarti ada yang baru.
 Klik untuk melihat isi 30 hari terakhir:
 
 - Kabar dari Marien, misalnya fitur baru.
-- Layar yang perlu perhatian, seperti layar yang melaporkan error. Klik salah satunya untuk membuka tab **Errors & logs** layar itu.
+- Layar yang perlu perhatian, seperti layar yang melaporkan error. Klik salah satunya untuk membuka tab **Error & log** layar itu.
 - Versi player baru.
 
-Klik **Mark all as read** untuk menghilangkan titiknya.
+Klik **Tandai semua dibaca** untuk menghilangkan titiknya.
 
 ## Jaga player tetap mutakhir
 
@@ -24,17 +24,17 @@ Marien Player mendapat versi baru dari waktu ke waktu. Isinya perbaikan masalah 
 
 ### Biarkan layarmu diperbarui otomatis
 
-1. Buka **Settings**, lalu **General**.
-2. Aktifkan **Auto update screens**.
+1. Buka **Pengaturan**, lalu **Umum**.
+2. Aktifkan **Perbarui layar otomatis**.
 3. Pilih jamnya. Layarmu akan memasang versi baru pada jam itu, jadi pilih jam yang sepi, misalnya pagi-pagi sekali.
 
 ### Perbarui satu layar
 
-Buka halaman layarnya. Kalau ada versi yang lebih baru, kamu melihat **An update is waiting**. Tekan tombol perbarui dan konfirmasi. Layar menampilkan kartu kecil selama mengunduh dan memasang, lalu menyalakan ulang player sendiri. Biasanya kurang dari semenit.
+Buka halaman layarnya. Kalau ada versi yang lebih baru, kamu melihat **Ada pembaruan yang menunggu**. Tekan tombol perbarui dan konfirmasi. Layar menampilkan kartu kecil selama mengunduh dan memasang, lalu menyalakan ulang player sendiri. Biasanya kurang dari semenit.
 
 Kamu bisa mengikutinya di halaman layar:
 
-**waiting for the screen to check in**, lalu **downloading**, lalu **installing**, lalu **updated**.
+**Menunggu layar check-in**, lalu **Mengunduh**, lalu **Memasang**, lalu **Diperbarui**.
 
 ## Kalau pembaruan macet
 
@@ -43,7 +43,7 @@ Kamu bisa mengikutinya di halaman layar:
 | Menunggu lama sekali | Layar offline, atau online tapi tidak bisa memasang sendiri. | Cek internet layar. Kalau sudah online tapi masih menunggu, kemungkinan layarnya bukan Device Owner. Pasang pembaruannya manual, atau siapkan [Device Owner](remote-device-owner-setup.md). |
 | Mengunduh, tapi pelan | Jaringannya lemah. Layar terus mencoba dan melanjutkan dari bagian yang terhenti. | Tunggu beberapa menit. Koneksi yang lebih baik membantu. |
 | Memasang, dan layar tidak kembali | Layar mulai memasang dan belum check-in lagi. | Cabut daya layar selama sepuluh detik, lalu colok lagi. Ketuk ikon Marien Player. |
-| Gagal | Halamannya menampilkan alasannya. | Tekan **Retry now**. Kalau gagal lagi, [kabari kami](fixing-a-screen.md#masih-macet-kabari-kami). |
+| Gagal | Halamannya menampilkan alasannya. | Tekan **Coba lagi sekarang**. Kalau gagal lagi, [kabari kami](fixing-a-screen.md#masih-macet-kabari-kami). |
 
 !!! tip
     Pembaruan tidak mematikan konten. Sampai versi baru terpasang, layar tetap memutar seperti biasa.
