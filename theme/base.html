@@ -1,0 +1,133 @@
+{#
+  The frame around every page: the brand along the top, the guides down the left, and the open one on a panel
+  that scrolls by itself, with "on this page" beside it. It is the look of the documentation in Marien
+  Monitoring. On a phone the list of guides is behind the menu button, and the page scrolls as a whole.
+#}
+{% import 'strings.html' as strings %}
+{% set lang = i18n_page_locale or i18n_current_language or 'en' %}
+{% set t = strings.STRINGS[lang] %}
+{% set home = 'id/' if lang == 'id' else '.' %}
+{% set version = build_date_utc.strftime('%Y%m%d%H%M%S') %}
+{% macro icon(name) %}<svg class="icon" aria-hidden="true"><use href="#i-{{ name }}"/></svg>{% endmacro %}
+
+{% macro guides() %}
+  {% for group in nav %}
+  <p class="nav-group">{{ group.title }}</p>
+  <ul>
+    {% for item in group.children %}
+    <li><a href="{{ item.url|url }}"{% if page and item.file == page.file %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+{% endmacro %}
+
+{% macro search_button() %}
+  <button type="button" class="search-button" data-open-search aria-haspopup="dialog">
+    {{ icon('search') }}<span>{{ t.search }}</span><kbd aria-hidden="true"></kbd>
+  </button>
+{% endmacro %}
+
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{% if page and page is not home %}{{ page.title|striptags }} - {% endif %}{{ config.site_name }}</title>
+  <meta name="description" content="{{ (page.meta.description if page and page.meta) or config.site_description }}">
+  {% if page and page.canonical_url %}<link rel="canonical" href="{{ page.canonical_url }}">{% endif %}
+  {% if page and page.previous_page %}<link rel="prev" href="{{ page.previous_page.url|url }}">{% endif %}
+  {% if page and page.next_page %}<link rel="next" href="{{ page.next_page.url|url }}">{% endif %}
+  {% if page %}{% for code, file in page.file.alternates.items() %}
+  <link rel="alternate" href="{{ file.page.canonical_url or file.url|url }}" hreflang="{{ code }}">
+  {% endfor %}{% endif %}
+  <link rel="icon" href="{{ 'images/favicon.png'|url }}">
+  {# Light or dark before the first paint, so a dark page never flashes white. docs.js uses the same key. #}
+  <script>
+    (function () {
+      var choice = null;
+      try { choice = localStorage.getItem('theme'); } catch (e) {}
+      var dark = choice === 'dark' || (choice !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    })();
+  </script>
+  <link rel="preload" href="{{ 'assets/fonts/inter-latin-wght-normal.woff2'|url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ 'assets/fonts/outfit-latin-wght-normal.woff2'|url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ 'assets/docs.css'|url }}?v={{ version }}">
+  <script defer src="{{ 'assets/docs.js'|url }}?v={{ version }}"></script>
+</head>
+<body>
+  {% include 'icons.html' %}
+  <a class="skip" href="#main">{{ t.skip }}</a>
+
+  <div class="top">
+    <header class="bar">
+      <a class="logo" href="{{ home|url }}">
+        <img src="{{ 'assets/marien-tile.png'|url }}" alt="" width="36" height="36">
+        <span>Marien<small>Docs</small></span>
+      </a>
+      <div class="actions">
+        {% if page %}{% for language in i18n_config.languages if language.locale != lang %}
+        {% set twin = page.file.alternates[language.locale] %}
+        {% if twin %}
+        <a class="button" href="{{ twin.url|url }}" hreflang="{{ language.locale }}" lang="{{ language.locale }}">
+          {{ icon('languages') }}<span class="wide">{{ language.name }}</span><span class="narrow" aria-hidden="true">{{ language.locale|upper }}</span>
+        </a>
+        {% endif %}
+        {% endfor %}{% endif %}
+        <div class="theme" hidden>
+          <button type="button" class="button button-icon" data-theme-button aria-haspopup="menu" aria-expanded="false" aria-label="{{ t.theme }}" title="{{ t.theme }}">{{ icon('monitor') }}</button>
+          <div class="menu" role="menu" aria-label="{{ t.theme }}" hidden>
+            {% for value, name in (('system', 'monitor'), ('light', 'sun'), ('dark', 'moon')) %}
+            <button type="button" role="menuitemradio" data-theme-choice="{{ value }}" aria-checked="false">{{ icon(name) }}<span>{{ t[value] }}</span>{{ icon('check') }}</button>
+            {% endfor %}
+          </div>
+        </div>
+        <button type="button" class="button button-icon menu-button" data-open-menu aria-haspopup="dialog" aria-label="{{ t.menu }}">{{ icon('menu') }}</button>
+      </div>
+    </header>
+    <div class="top-search">{{ search_button() }}</div>
+  </div>
+
+  <div class="frame">
+    <div class="side">
+      <div class="side-search">{{ search_button() }}</div>
+      <nav class="nav" aria-label="{{ t.guides }}">{{ guides() }}</nav>
+    </div>
+    <main id="main" tabindex="-1">
+      <div class="page">
+        <article>{% block article %}{% endblock %}</article>
+        <aside>{% block aside %}{% endblock %}</aside>
+      </div>
+    </main>
+  </div>
+
+  <dialog class="drawer" id="menu" aria-label="{{ t.guides }}">
+    <div class="drawer-panel">
+      <div class="drawer-head"><button type="button" class="button button-icon" data-close aria-label="{{ t.close }}">{{ icon('x') }}</button></div>
+      <nav class="nav" aria-label="{{ t.guides }}">{{ guides() }}</nav>
+    </div>
+  </dialog>
+
+  <dialog class="search" id="search" aria-label="{{ t.search_title }}" data-index="{{ ('search/' ~ lang ~ '.json')|url }}?v={{ version }}" data-base="{{ '.'|url }}" data-none="{{ t.search_none }}" data-failed="{{ t.search_failed }}">
+    <div class="search-panel">
+      <div class="search-field">
+        {{ icon('search') }}
+        <input type="search" enterkeyhint="go" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-autocomplete="list" aria-controls="hits" aria-label="{{ t.search_title }}" placeholder="{{ t.search_hint }}">
+        <button type="button" data-close aria-label="{{ t.close }}">{{ icon('x') }}</button>
+      </div>
+      <div class="search-list">
+        <ul id="hits" role="listbox" aria-label="{{ t.search_title }}"></ul>
+        <p class="search-none" role="status" hidden></p>
+      </div>
+      <div class="search-keys" aria-hidden="true">
+        <span><kbd>{{ icon('arrow-up') }}</kbd><kbd>{{ icon('arrow-down') }}</kbd>{{ t.select }}</span>
+        <span><kbd>{{ icon('corner-down-left') }}</kbd>{{ t.go }}</span>
+        <span><kbd>esc</kbd>{{ t.close }}</span>
+      </div>
+    </div>
+  </dialog>
+
+  {# The copy button docs.js puts on every command. #}
+  <template id="copy"><button type="button" class="copy" aria-label="{{ t['copy'] }}" title="{{ t['copy'] }}" data-copied="{{ t.copied }}">{{ icon('copy') }}{{ icon('check') }}</button></template>
+</body>
+</html>
