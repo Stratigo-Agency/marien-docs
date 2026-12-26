@@ -15,7 +15,7 @@ A playlist is what a screen plays, one item after another, in a loop. Each item 
 
 ![Naming a new playlist](images/playlist/01-new-playlist.png)
 
-**2.** Click **Add media**. A small menu opens with three choices: **Media**, **New Scene** and **Website**. The next sections explain each one.
+**2.** Click **Add media**. A small menu opens with three choices: **Media**, **New scene** and **Website**. The next sections explain each one.
 
 ![The Add media menu](images/playlist/02-add-menu.png)
 
@@ -43,7 +43,7 @@ Each one becomes a row in your playlist.
 
 ## Add a scene
 
-**5.** Click **Add media**, then **New Scene**. This opens a canvas where you can put several pictures, videos, text and even the weather on one screen, a bit like Canva. It has its own guide: [Design a Scene](designing-a-scene.md).
+**5.** Click **Add media**, then **New scene**. This opens a canvas where you can put several pictures, videos, text and even the weather on one screen, a bit like Canva. It has its own guide: [Design a Scene](designing-a-scene.md).
 
 ## Arrange and save
 
@@ -51,12 +51,12 @@ Each one becomes a row in your playlist.
 
 - Drag a row up or down to change the order.
 - Click a row's time (for example **10s**) to change how long it shows. **Set all durations** changes every row at once.
-- Click the pencil icon to edit a scene, or the bin icon to remove an item.
-- Use the switch on the right to skip an item without deleting it.
+- Click the pencil to edit a scene. To remove an item, click the three dots, then **Remove from playlist**.
+- Click the eye to skip an item without deleting it.
 
 Click **Save**.
 
-![A finished playlist with a picture, a video, a website and a scene](images/playlist/06-arranged.png)
+![A finished playlist with a video, pictures and a website](images/playlist/06-arranged.png)
 
 !!! tip
     The preview on the right shows the playlist in your screen's shape. Pick your screen in its dropdown to check how everything fits.

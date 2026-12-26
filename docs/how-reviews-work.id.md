@@ -1,4 +1,4 @@
-# Cara Kerja Review
+# Cara Kerja Persetujuan
 
 <figure class="walkthrough">
   <video controls preload="none" playsinline poster="/videos/how-reviews-work-id.jpg">
@@ -7,60 +7,60 @@
   <figcaption>Video 40 detik, tanpa suara</figcaption>
 </figure>
 
-Review membuat owner (pemilik akun) bisa memeriksa perubahan sebelum perubahan itu sampai ke layar. Saat [sub-account](adding-a-sub-account.md) menyimpan sesuatu yang akan mengubah tampilan di layar, perubahan itu menunggu di **Reviews**. Owner melihatnya, lalu menyetujui atau menolaknya. Selama belum diputuskan, layar tetap menampilkan apa yang tadi tampil.
+Persetujuan membuat pemilik akun bisa memeriksa perubahan sebelum perubahan itu sampai ke layar. Saat [sub akun](adding-a-sub-account.md) menyimpan sesuatu yang akan mengubah tampilan di layar, perubahan itu menunggu di **Persetujuan**. Pemilik melihatnya, lalu menyetujui atau menolaknya. Selama belum diputuskan, layar tetap menampilkan apa yang tadi tampil.
 
-Owner sendiri tidak perlu review. Perubahan dari owner langsung masuk ke layar.
+Pemilik sendiri tidak perlu persetujuan. Perubahannya langsung masuk ke layar. Pemilik juga bisa mematikan persetujuan untuk sub akun yang dipercaya: lihat [Tambah Sub Akun](adding-a-sub-account.md#kelola-sub-akun-nanti). Perubahan sub akun itu juga langsung masuk ke layarnya.
 
-## Apa saja yang perlu di-review?
+## Apa saja yang perlu disetujui?
 
-Kalau sub-account melakukan salah satu hal ini, owner harus menyetujuinya lebih dulu:
+Kalau sub akun melakukan salah satu hal ini, pemilik harus menyetujuinya lebih dulu:
 
 - Menyimpan playlist yang sedang tayang di sebuah layar
-- Membuat, mengubah, atau menghapus campaign
+- Membuat, mengubah, atau menghapus kampanye
 - Membuat, mengubah, atau menghapus jadwal (schedule)
 - Memilih playlist apa yang diputar sebuah layar
 
 Selain itu langsung tersimpan. Misalnya mengunggah media, mengganti nama sesuatu, atau mengedit playlist yang belum tayang di layar mana pun.
 
-## Kalau kamu sub-account: kirim perubahan
+## Kalau kamu sub akun: kirim perubahan
 
-**1.** Edit playlist (atau campaign), lalu klik **Save**. Akan muncul kotak **Send for review?** yang menyebutkan layar mana saja yang akan berubah. Klik **Send for review**.
+**1.** Edit playlist (atau kampanye), lalu klik **Simpan**. Akan muncul kotak **Kirim untuk disetujui?** yang menyebutkan layar mana saja yang akan berubah. Klik **Kirim untuk disetujui**.
 
-![Kotak Send for review](images/review/01-send-for-review.png)
+![Kotak Kirim untuk disetujui](images/ui-id/review/01-send-for-review.png)
 
-**2.** Di bagian atas muncul pesan **Sent for review**. Di layar belum ada yang berubah.
+**2.** Di halaman itu muncul pesan **Dikirim untuk disetujui**. Di layar belum ada yang berubah.
 
-![Pesan setelah perubahan dikirim](images/review/02-sent.png)
+![Pesan setelah perubahan dikirim](images/ui-id/review/02-sent.png)
 
-**3.** Untuk memantaunya, buka **Reviews** di menu. Perubahanmu tercatat di bagian **Waiting**.
+**3.** Untuk memantaunya, buka **Persetujuan** di menu. Perubahanmu tercatat di bagian **Menunggu**.
 
-![Halaman Reviews milik sub-account](images/review/03-waiting.png)
+![Halaman Persetujuan milik sub akun](images/ui-id/review/03-waiting.png)
 
 !!! tip
-    Berubah pikiran? Buka review-nya lalu klik **Withdraw** selama statusnya masih **Waiting**.
+    Berubah pikiran? Buka perubahannya lalu klik **Tarik kembali** selama statusnya masih **Menunggu**.
 
-## Kalau kamu owner: setujui atau tolak
+## Kalau kamu pemilik: setujui atau tolak
 
-**4.** Saat ada perubahan masuk, **Reviews** di menu menampilkan angka kecil. Buka **Reviews**, lalu klik perubahan tersebut.
+**4.** Saat ada perubahan masuk, **Persetujuan** di menu menampilkan angka kecil. Buka **Persetujuan**, lalu klik perubahan tersebut.
 
-![Halaman Reviews milik owner](images/review/04-owner-list.png)
+![Halaman Persetujuan milik pemilik](images/ui-id/review/04-owner-list.png)
 
-**5.** Halamannya menunjukkan siapa yang mengirim dan layar mana yang terpengaruh. Pakai tab **Before** dan **After** untuk membandingkan. Klik sebuah item untuk melihat pratinjaunya dalam bentuk layar.
+**5.** Halamannya menunjukkan siapa yang mengirim dan layar mana yang terpengaruh. Pakai tab **Sebelum** dan **Sesudah** untuk membandingkan. Klik sebuah item untuk melihat pratinjaunya dalam bentuk layar.
 
-![Tab "After": apa yang akan tampil di layar](images/review/05-review-after.png)
+![Tab "Sesudah": apa yang akan tampil di layar](images/ui-id/review/05-review-after.png)
 
-![Tab "Before": apa yang tampil di layar sekarang](images/review/06-review-before.png)
+![Tab "Sebelum": apa yang tampil di layar sekarang](images/ui-id/review/06-review-before.png)
 
-**6.** Klik **Approve** kalau sudah sesuai, lalu klik **Approve** sekali lagi untuk konfirmasi. Perubahan langsung diterapkan, dan layar akan mengikutinya dalam beberapa detik. Review-nya berstatus **Approved**.
+**6.** Klik **Setujui** kalau sudah sesuai, lalu klik **Setujui** sekali lagi untuk konfirmasi. Perubahan langsung diterapkan, dan layar akan mengikutinya dalam beberapa detik. Statusnya menjadi **Disetujui**.
 
-![Review yang sudah disetujui](images/review/07-approved.png)
+![Perubahan yang sudah disetujui](images/ui-id/review/07-approved.png)
 
-**7.** Atau klik **Reject**. Kamu bisa menulis catatan alasannya supaya orangnya tahu apa yang perlu diperbaiki. Lalu klik **Reject** sekali lagi. Tidak ada yang berubah di layar.
+**7.** Atau klik **Tolak**. Kamu bisa menulis catatan alasannya supaya orangnya tahu apa yang perlu diperbaiki. Lalu klik **Tolak** sekali lagi. Tidak ada yang berubah di layar.
 
-![Menolak perubahan dengan catatan](images/review/08-reject.png)
+![Menolak perubahan dengan catatan](images/ui-id/review/08-reject.png)
 
 ## Lihat hasilnya
 
-Orang yang mengirim perubahan akan menemukannya di **Reviews** dengan status **Approved** atau **Rejected**. Kalau kamu menulis catatan, catatan itu bisa mereka baca di sana.
+Orang yang mengirim perubahan akan menemukannya di **Persetujuan** dengan status **Disetujui** atau **Ditolak**. Kalau kamu menulis catatan, catatan itu bisa mereka baca di sana.
 
-![Halaman Reviews setelah ada keputusan](images/review/09-result.png)
+![Halaman Persetujuan setelah ada keputusan](images/ui-id/review/09-result.png)

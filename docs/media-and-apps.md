@@ -51,7 +51,7 @@ Apps are small pages made for screens. Add one inside a scene: open the scene ed
 ### Clock
 
 - Pick an analog face, digits, or a world clock with several cities.
-- Choose a time zone, 12 or 24 hours, and whether to show seconds.
+- Choose a time zone, 12 or 24 hours, and whether to show a second hand (analog only).
 - The clock keeps running if the internet drops.
 
 !!! note

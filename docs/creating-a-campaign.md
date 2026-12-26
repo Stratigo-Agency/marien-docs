@@ -19,7 +19,7 @@ A campaign puts playlists on screens: all the time, or on a schedule.
 **2.** Choose what plays:
 
 - **One playlist**: pick one playlist to play all day, every day.
-- **Schedule**: add a playlist per time slot (hours and days), with optional start and end dates.
+- **Schedule**: give each playlist its own hours and days. Click **Add playlist** for another one. To make a playlist run only between certain dates, click **Set dates** under that playlist: every playlist has its own dates.
 
 Click **Next**.
 
@@ -36,4 +36,4 @@ Click **Next**.
 To change it later, open it from **Campaigns**, edit, and click **Save & Apply**.
 
 !!! note "On a sub-account?"
-    The confirm box says **Send for review** instead. Nothing changes on the screens until the owner approves it. See [How Reviews Work](how-reviews-work.md).
+    The confirm box says **Send for review** instead. Nothing changes on the screens until the owner approves it, unless the owner turned approval off for you. See [How Reviews Work](how-reviews-work.md).

@@ -1,6 +1,6 @@
 # Player Web atau Android
 
-Marien punya dua player. Keduanya menampilkan playlist dan campaign yang sama. Bedanya ada di apa yang bisa dilakukan layar dengan sendirinya. Halaman ini membantumu memilih.
+Marien punya dua player. Keduanya menampilkan playlist dan kampanye yang sama. Bedanya ada di apa yang bisa dilakukan layar dengan sendirinya. Halaman ini membantumu memilih.
 
 ## Pilih dalam sepuluh detik
 

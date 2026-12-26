@@ -9,7 +9,7 @@
 
 Reviews let the owner of an account check changes before they reach the screens. When a [sub-account](adding-a-sub-account.md) saves something that would change what a screen shows, the change waits in **Reviews**. The owner looks at it, then approves or rejects it. Until then, the screens keep showing what they showed before.
 
-Owners don't need reviews. Their changes go straight to the screens.
+Owners don't need reviews. Their changes go straight to the screens. The owner can also turn approval off for a sub-account they trust: see [Add a Sub-account](adding-a-sub-account.md#manage-a-sub-account-later). Its changes then go straight to its screens too.
 
 ## What needs a review?
 
@@ -28,7 +28,7 @@ Everything else is saved right away. For example uploading media, renaming somet
 
 ![The Send for review box](images/review/01-send-for-review.png)
 
-**2.** A message at the top says **Sent for review**. Nothing has changed on the screen yet.
+**2.** A message on the page says **Sent for review**. Nothing has changed on the screen yet.
 
 ![The message after sending](images/review/02-sent.png)
 
