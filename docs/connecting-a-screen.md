@@ -26,5 +26,5 @@ The screen must be showing a pairing code. See [Set Up Your Device](setting-up-y
 ![The new screen's page](images/pairing/06-screen-page.png)
 
 !!! tip
-    Codes expire after 15 minutes; the screen shows a new one by itself. If the screen hangs in portrait or upside down, change it on the screen's page under **Device Control**, then **Rotation**.
+    Codes expire after 15 minutes; the screen shows a new one by itself. If the screen hangs in portrait or upside down, change it on the screen's page under **Device control**, then **Rotation**.
 

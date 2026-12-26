@@ -1,6 +1,6 @@
 # Pengaturan Layar
 
-Atur perilaku layar dari mejamu: menghadap ke mana, sekeras apa suaranya, dan kapan tidur. Buka **Screens**, klik layarnya, lalu buka tab **Device Control**.
+Atur perilaku layar dari mejamu: menghadap ke mana, sekeras apa suaranya, dan kapan tidur. Buka **Layar**, klik layarnya, lalu buka tab **Kontrol perangkat**.
 
 Perubahan langsung disimpan ke layar. Kalau layar sedang offline, Marien menyimpan perubahannya dan mengirimnya begitu layar online lagi.
 
@@ -8,7 +8,7 @@ Perubahan langsung disimpan ke layar. Kalau layar sedang offline, Marien menyimp
 
 Pakai ini kalau gambar miring atau terbalik, atau kalau layarnya memang dipasang berdiri.
 
-1. Buka **Rotation** dan pilih sudutnya.
+1. Buka **Rotasi** dan pilih sudutnya.
 2. Untuk layar yang berdiri, coba **90°** dulu. Kalau gambarnya terbalik, pakai **270°**.
 
 Kamu tidak perlu mengubah rotasi di pengaturan Android perangkatnya. Marien yang mengurusnya.
@@ -16,7 +16,7 @@ Kamu tidak perlu mengubah rotasi di pengaturan Android perangkatnya. Marien yang
 ## Volume dan kecerahan
 
 - **Volume** mengatur sekeras apa speaker layar.
-- **Brightness** mengatur seterang apa panelnya.
+- **Kecerahan** mengatur seterang apa panelnya.
 
 Kecerahan paling bisa diatur di layar yang sudah jadi [Device Owner](remote-device-owner-setup.md). Di layar Android lain, pengaturan hanya bertahan selama player tampil di depan. Di TV yang memakai stick atau box HDMI, Marien tidak bisa mengubah kecerahan sama sekali. Pakai remote TV-nya.
 
@@ -24,7 +24,7 @@ Kecerahan paling bisa diatur di layar yang sudah jadi [Device Owner](remote-devi
 
 Nyalakan dan matikan layar otomatis di hari dan jam yang kamu pilih. Toko yang tutup jam 9 malam tidak perlu layar menyala semalaman.
 
-1. Buka **Power schedule**.
+1. Buka **Jadwal nyala-mati**.
 2. Pilih harinya dan atur jam nyala dan jam matinya.
 3. Simpan.
 
@@ -34,13 +34,13 @@ Arti "mati" tergantung jenis layarnya:
 - **Layar lain** menampilkan hitam, berhenti memutar konten, dan membiarkan timer tidur perangkat mematikan layarnya. Supaya paling gelap, atur waktu tidur yang pendek di pengaturan Display perangkat.
 
 !!! warning "Cek zona waktunya"
-    Jadwal mengikuti zona waktu layar itu sendiri. Kalau zona waktunya **UTC** dan kamu tidak di UTC, layar akan menyala dan mati di jam yang salah. Buka tab **Settings** di halaman layar dan pilih zona waktu yang benar. Kamu juga bisa mengatur zona waktu bawaan untuk layar baru di **Settings**, lalu **General**.
+    Jadwal mengikuti zona waktu layar itu sendiri. Kalau zona waktunya **UTC** dan kamu tidak di UTC, layar akan menyala dan mati di jam yang salah. Buka tab **Pengaturan** di halaman layar dan pilih zona waktu yang benar. Kamu juga bisa mengatur zona waktu bawaan untuk layar baru di **Pengaturan**, lalu **Umum**.
 
-Kalau ada yang menyalakan atau mematikan layar secara manual, jadwal bisa berhenti sementara. Tekan **Resume schedule** supaya jadwal berjalan lagi.
+Kalau ada yang menyalakan atau mematikan layar secara manual, jadwal bisa berhenti sementara. Tekan **Lanjutkan jadwal** supaya jadwal berjalan lagi.
 
 ## Kunci layar sentuh
 
-Aktifkan **Touchscreen** lock kalau layar ada di tempat umum dan tidak boleh disentuh. Sentuhan tidak berefek sampai kamu mematikannya.
+Aktifkan kunci **Layar sentuh** kalau layar ada di tempat umum dan tidak boleh disentuh. Sentuhan tidak berefek sampai kamu mematikannya.
 
 !!! note
     Saat layar sedang dikendalikan dari jauh, kuncinya dilepas supaya ketukan dari jauh bisa bekerja. Kuncinya kembali setelah sesi selesai.
@@ -49,14 +49,14 @@ Aktifkan **Touchscreen** lock kalau layar ada di tempat umum dan tidak boleh dis
 
 Dua pengaturan ini untuk layar Android.
 
-- **App lock PIN** adalah kode angka. Siapa pun yang mau keluar dari player harus mengetiknya. Tanpa PIN, siapa saja yang bisa menyentuh layar bisa keluar. Belum tahu caranya? Lihat [Keluar dari Player](leaving-the-player.md).
-- **Back to app** mengembalikan player setelah 30 detik tanpa sentuhan. Teknisi yang sedang bekerja di aplikasi lain tidak ditarik kembali selama masih mengetuk.
+- **PIN kunci aplikasi** adalah kode angka. Siapa pun yang mau keluar dari player harus mengetiknya. Tanpa PIN, siapa saja yang bisa menyentuh layar bisa keluar. Belum tahu caranya? Lihat [Keluar dari Player](leaving-the-player.md).
+- **Kembali ke aplikasi** mengembalikan player setelah 30 detik tanpa sentuhan. Teknisi yang sedang bekerja di aplikasi lain tidak ditarik kembali selama masih mengetuk.
 
 Untuk kunci paling kuat, jadikan layarnya [Device Owner](remote-device-owner-setup.md). Tanpa itu, tombol Home dan gestur dari tepi layar masih bisa keluar dari player.
 
 ## Kelompokkan layarmu
 
-Layarnya banyak? Masukkan ke grup, misalnya "Cabang Bandung" atau "Lobi". Di halaman layar, buka **Group** dan pilih satu, atau pilih **Add new group**. Grup menjaga daftar layar yang panjang tetap rapi.
+Layarnya banyak? Masukkan ke grup, misalnya "Cabang Bandung" atau "Lobi". Di halaman layar, buka **Grup** dan pilih satu, atau pilih **Tambah grup baru**. Grup menjaga daftar layar yang panjang tetap rapi.
 
 ## Pengaturan apa saja yang ada di tiap player?
 

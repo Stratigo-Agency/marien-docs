@@ -4,7 +4,7 @@ Use this list every time you set up a screen for a client. It puts the other gui
 
 ## Before you go
 
-- [ ] The client's account has a free screen slot. Check **Settings**, then **Limits**. If every slot is taken, ask Marien for a higher limit.
+- [ ] The client's account has a free screen slot. Check **Settings**, then **Plan & limits**. If every point is in use, ask Marien for more points.
 - [ ] You know the player: [web or Android](web-or-android-player.md)? Smart TVs use the web player. Android boxes, sticks and panels use the Android player.
 - [ ] A laptop on the **same Wi-Fi** as the screen. You will need it for Device Owner and the WebView.
 

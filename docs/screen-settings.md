@@ -1,6 +1,6 @@
 # Screen Settings
 
-Change how a screen behaves from your desk: which way it faces, how loud it is, and when it sleeps. Open **Screens**, click the screen, then open the **Device Control** tab.
+Change how a screen behaves from your desk: which way it faces, how loud it is, and when it sleeps. Open **Screens**, click the screen, then open the **Device control** tab.
 
 Changes are saved to the screen right away. If the screen is offline, Marien keeps the change and sends it when the screen is back online.
 

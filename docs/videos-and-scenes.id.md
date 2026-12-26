@@ -18,7 +18,7 @@ Layar itu komputer kecil, dan video adalah pekerjaan berat buatnya. Beberapa bat
 
 Kalau dua video bicara bersamaan, tidak ada yang terdengar jelas. Jadi saat kamu menyalakan suara satu video, Marien membisukan yang lain. Editor memberi tahu video mana saja yang dibisukan.
 
-Untuk memilih video yang bersuara, klik videonya di scene lalu tekan **Unmute**.
+Untuk memilih video yang bersuara, klik videonya di scene lalu tekan **Nyalakan suara**.
 
 ## Berapa lama scene tampil?
 
@@ -28,8 +28,8 @@ Scene dengan satu video tampil selama video itu. Scene dengan beberapa video tam
 
 Klik gambar atau videonya, lalu pilih cara menaruhnya di kotak:
 
-- **Fit** menampilkan semuanya. Sisa ruang diisi background scene.
-- **Fill** menutupi seluruh kotak dan bisa memotong bagian pinggir. Pakai ikon crop untuk memilih bagian yang tampil.
+- **Muat** menampilkan semuanya. Sisa ruang diisi background scene.
+- **Isi penuh** menutupi seluruh kotak dan bisa memotong bagian pinggir. Pakai ikon crop untuk memilih bagian yang tampil.
 - **Gepeng** (memelarkan) untuk kotak yang pendek dan lebar, kalau kamu mau semuanya kelihatan. Tarik handle mana saja di gambar atau video, dan ia melar mengikuti bentuk yang kamu buat. Tahan **Shift** supaya proporsinya tetap.
 
 ## Musik latar

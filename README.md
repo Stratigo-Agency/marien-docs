@@ -30,7 +30,7 @@ Pages are Markdown. The few things worth knowing:
 
 ## Two languages
 
-The site is in English (`docs.marien.co.id/`) and Indonesian (`docs.marien.co.id/id/`); readers switch with the language icon in the header. Every page is a pair of files: `creating-a-campaign.md` is English, `creating-a-campaign.id.md` is its Indonesian twin. When you change one, change the other. Indonesian copy uses "kamu", never "Anda", and keeps button names exactly as they appear in Marien CMS (which is in English), e.g. klik **Connect a screen**.
+The site is in English (`docs.marien.co.id/`) and Indonesian (`docs.marien.co.id/id/`); readers switch with the language icon in the header. Every page is a pair of files: `creating-a-campaign.md` is English, `creating-a-campaign.id.md` is its Indonesian twin. When you change one, change the other. Indonesian copy uses "kamu", never "Anda", and uses the button names of the Indonesian CMS, e.g. klik **Hubungkan layar**, with screenshots from `docs/images/ui-id/`.
 
 ## Adding a page
 
